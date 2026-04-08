@@ -1,0 +1,54 @@
+{
+  "newsapi": {
+    "enabled": true,
+    "base_url": "https://newsapi.org/v2",
+    "endpoints": {
+      "everything": "/everything",
+      "top_headlines": "/top-headlines"
+    },
+    "rate_limit": {
+      "requests_per_day": 100,
+      "requests_per_minute": 3
+    },
+    "languages": ["de", "en"],
+    "sort_by": "publishedAt"
+  },
+  "yfinance": {
+    "enabled": true,
+    "source": "Yahoo Finance",
+    "free_tier": true,
+    "features": [
+      "historical_data",
+      "volume",
+      "volatility",
+      "dividends"
+    ]
+  },
+  "reddit": {
+    "enabled": true,
+    "subreddits": [
+      "Finanzen",
+      "Stocks",
+      "Germany",
+      "stocks"
+    ],
+    "search_limit": 100
+  },
+  "xetra": {
+    "enabled": true,
+    "sources": [
+      "DBG Xetra Official Public Data",
+      "boerse-frankfurt.de",
+      "BaFin Database"
+    ],
+    "data_types": [
+      "large_transactions",
+      "insider_transactions",
+      "volume_data"
+    ]
+  },
+  "sentiment_models": {
+    "german": "distiluse-base-multilingual-cased-v2",
+    "english": "distilbert-base-uncased-finetuned-sst-2-english"
+  }
+}

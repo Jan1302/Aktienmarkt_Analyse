@@ -1,0 +1,41 @@
+{
+  "anomaly_detection": {
+    "algorithm": "isolation_forest",
+    "contamination": 0.1,
+    "n_estimators": 100,
+    "features": [
+      "daily_return",
+      "volume_change",
+      "volatility",
+      "price_gap"
+    ],
+    "threshold": 0.7
+  },
+  "sentiment_analysis": {
+    "model": "distiluse-base-multilingual-cased-v2",
+    "batch_size": 32,
+    "labels": [
+      "positive",
+      "neutral",
+      "negative"
+    ]
+  },
+  "impact_analysis": {
+    "correlation_window_hours": 24,
+    "impact_score_scale": 10,
+    "categories": [
+      "earnings",
+      "merger",
+      "regulation",
+      "management",
+      "product",
+      "other"
+    ]
+  },
+  "training": {
+    "lookback_days": 730,
+    "train_test_split": 0.8,
+    "validation_split": 0.1,
+    "model_save_path": "data/models/anomaly_detector.pkl"
+  }
+}

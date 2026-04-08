@@ -1,0 +1,64 @@
+{
+  "mdax": [
+    "SAP.DE",
+    "SIE.DE",
+    "IFX.DE",
+    "ALV.DE",
+    "DAI.DE",
+    "BMW.DE",
+    "MAN.DE",
+    "VNA.DE",
+    "HEI.DE",
+    "EOAN.DE",
+    "BAYN.DE",
+    "BAS.DE",
+    "MBG.DE",
+    "VOW.DE",
+    "LEG.DE"
+  ],
+  "sdax": [
+    "UTDI.DE",
+    "EXS.DE",
+    "ADS.DE",
+    "PUM.DE",
+    "ZAL.DE",
+    "FRES.DE",
+    "TZUR.DE",
+    "ASR.DE",
+    "SRT.DE",
+    "HNR1.DE",
+    "KCO.DE",
+    "RHM.DE",
+    "SNH.DE",
+    "TUI1.DE",
+    "KBC.DE"
+  ],
+  "tecdax": [
+    "SAP.DE",
+    "DHER.DE",
+    "1COV.DE",
+    "SHL.DE",
+    "OTCO.DE",
+    "SRT.DE",
+    "EOAN.DE",
+    "ASML.AS",
+    "ADM.DE",
+    "XETRA.DE"
+  ],
+  "sentiment_keywords": {
+    "positive": [
+      "Gewinn",
+      "Übernahme",
+      "Expansion",
+      "Rekordumsatz",
+      "Steigerung"
+    ],
+    "negative": [
+      "Verlust",
+      "Rückgang",
+      "Rücktritt",
+      "Warnung",
+      "Insolvenz"
+    ]
+  }
+}
